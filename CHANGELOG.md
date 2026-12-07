@@ -1,5 +1,24 @@
 # Changelog
 
+## [5.1.0](https://github.com/rolehippie/locales/compare/v5.0.0...v5.1.0) (2026-12-07)
+
+* automated release update [skip ci] ([7b4730b](https://github.com/rolehippie/locales/commit/7b4730bb194305204b2df9d9b5a8e8f96d89f5cd))
+* automated release update [skip ci] ([5407695](https://github.com/rolehippie/locales/commit/54076959f568bd124f359a6bd5203def01ef9bd9))
+* automated release update [skip ci] ([574dad5](https://github.com/rolehippie/locales/commit/574dad58f9573dc2b7b304a7884beaffb9d94851))
+
+### Dependencies
+
+* **minor:** update dependency community.general to >=14.1.0,<14.2.0 ([#99](https://github.com/rolehippie/locales/issues/99)) ([dc8f6ab](https://github.com/rolehippie/locales/commit/dc8f6ab1e6f924f8ae858a5240b290da963298cc))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#98](https://github.com/rolehippie/locales/issues/98)) ([52dca42](https://github.com/rolehippie/locales/commit/52dca4277da8873a9ae6f981024fcf3e9553f46b))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#94](https://github.com/rolehippie/locales/issues/94)) ([b6dfd62](https://github.com/rolehippie/locales/commit/b6dfd620fdab3b3bdc72d7a77543c138249c6f55))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#95](https://github.com/rolehippie/locales/issues/95)) ([8606bed](https://github.com/rolehippie/locales/commit/8606bed64d7f17ad84c31d5e2982f7112b3fb83d))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#96](https://github.com/rolehippie/locales/issues/96)) ([f89fd20](https://github.com/rolehippie/locales/commit/f89fd20c5afe6662594a8e392f7e5b9de425b235))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#101](https://github.com/rolehippie/locales/issues/101)) ([f474f39](https://github.com/rolehippie/locales/commit/f474f39eb7e2b9d2e0eb0f7291ef85907191da41))
+* **mise:** update dependency prek to v0.5.11 ([#93](https://github.com/rolehippie/locales/issues/93)) ([71be454](https://github.com/rolehippie/locales/commit/71be454a9fa6f4f044059e99503b476734538975))
+* **mise:** update dependency prek to v0.5.12 ([#97](https://github.com/rolehippie/locales/issues/97)) ([bf153a2](https://github.com/rolehippie/locales/commit/bf153a2218daa58952b34265c0226fd31f148efd))
+* **mise:** update dependency prek to v0.6.0 ([#100](https://github.com/rolehippie/locales/issues/100)) ([cc135eb](https://github.com/rolehippie/locales/commit/cc135eb8aebbcf407ac090c18a4ce849604f902e))
+* **mise:** update dependency prek to v0.6.1 ([#102](https://github.com/rolehippie/locales/issues/102)) ([fad6b4e](https://github.com/rolehippie/locales/commit/fad6b4e970f6d8c4513e28fa39dbf80200aa69c5))
+
 ## [5.0.0](https://github.com/rolehippie/locales/compare/v4.9.0...v5.0.0) (2026-11-09)
 
 ### Dependencies
